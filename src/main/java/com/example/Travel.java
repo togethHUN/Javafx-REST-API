@@ -21,7 +21,7 @@ public class Travel {
     
     @Override
     public String toString() {
-        return "\nid: " + id + ", country: " + country + ", city: " + city + ", attraction: " + attraction;
+        return "\n" + id + ":" + country + ":" + city + ":" + attraction;
     }
     public int getId() {
         return id;
