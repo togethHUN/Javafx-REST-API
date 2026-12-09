@@ -1,0 +1,45 @@
+2026-12-09
+
+JavaFX REST API témazáró
+Oktatás -> Programozás -> Feladatok -> REST kliens
+
+
+
+
+
+
+BorderPane
+
+
+Stage currentStage
+
+
+central sonatype resclient snippet a pom.xml-be
+module-info -> com.google.gson felvétele
+
+
+TableView
+TableColumn (amennyi szükséges)
+
+HBox jobbra, gomb(ok) bele
+
+
+controller view skeleton
+
+
+tárolóosztály:
+osztályváltozók, 3 konstruktor, getterek & setterek
+
+
+
+(utolsó commit átírása ugyanaz plusz -> --amend, de csak akkor ha nem volt push előtte)
+
+Repository interface
+
+
+osztály ami implementálja
+
+
+
+response osztály
+
